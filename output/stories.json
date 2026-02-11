@@ -1,0 +1,27 @@
+{
+    "Epics": [
+        {
+            "Epic": "User Authentication",
+            "Stories": [
+                "User registers with email and password",
+                "User logs in with valid credentials",
+                "User sees error on invalid login",
+                "User logs out successfully"
+            ]
+        },
+        {
+            "Epic": "Product Management",
+            "Stories": [
+                "User searches for products",
+                "User views product details"
+            ]
+        },
+        {
+            "Epic": "Order Management",
+            "Stories": [
+                "User adds products to cart",
+                "User places an order successfully"
+            ]
+        }
+    ]
+}

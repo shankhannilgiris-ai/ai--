@@ -1,0 +1,72 @@
+{
+    "TestCases": [
+        {
+            "story": "User registers with email and password",
+            "steps": [
+                "Perform the action described in the story",
+                "Verify expected system behavior"
+            ],
+            "expected_result": "System should behave as expected"
+        },
+        {
+            "story": "User logs in with valid credentials",
+            "steps": [
+                "Perform the action described in the story",
+                "Verify expected system behavior"
+            ],
+            "expected_result": "System should behave as expected"
+        },
+        {
+            "story": "User sees error on invalid login",
+            "steps": [
+                "Open application",
+                "Enter valid username",
+                "Enter valid password",
+                "Click login",
+                "Verify dashboard is displayed"
+            ],
+            "expected_result": "User should be logged in successfully"
+        },
+        {
+            "story": "User logs out successfully",
+            "steps": [
+                "Perform the action described in the story",
+                "Verify expected system behavior"
+            ],
+            "expected_result": "System should behave as expected"
+        },
+        {
+            "story": "User searches for products",
+            "steps": [
+                "Enter product keyword",
+                "Click search",
+                "Verify product list is displayed"
+            ],
+            "expected_result": "Matching products should be shown"
+        },
+        {
+            "story": "User views product details",
+            "steps": [
+                "Perform the action described in the story",
+                "Verify expected system behavior"
+            ],
+            "expected_result": "System should behave as expected"
+        },
+        {
+            "story": "User adds products to cart",
+            "steps": [
+                "Perform the action described in the story",
+                "Verify expected system behavior"
+            ],
+            "expected_result": "System should behave as expected"
+        },
+        {
+            "story": "User places an order successfully",
+            "steps": [
+                "Perform the action described in the story",
+                "Verify expected system behavior"
+            ],
+            "expected_result": "System should behave as expected"
+        }
+    ]
+}

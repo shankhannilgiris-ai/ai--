@@ -1,0 +1,107 @@
+Project: Online Shopping Web Application
+Version: 1.0
+1. Introduction
+
+The purpose of this document is to define the business requirements for an Online Shopping Web Application. The application allows users to browse products, manage their accounts, and place orders securely. This BRD will serve as the primary input for testing and automation activities.
+
+2. Business Objective
+
+The objective of the system is to:
+
+Provide a smooth and secure online shopping experience
+
+Allow users to search, purchase, and manage orders efficiently
+
+Ensure system reliability through proper testing and automation
+
+3. Scope of the Application
+In-Scope Features:
+
+User Registration and Login
+
+Product Search and Viewing
+
+Cart Management
+
+Order Placement
+
+Logout functionality
+
+Out-of-Scope Features:
+
+Admin panel
+
+Third-party seller onboarding
+
+Recommendation engine
+
+4. User Roles
+Role	Description
+Customer	End user who browses and purchases products
+System	Backend services that process requests
+5. Functional Requirements
+5.1 User Authentication
+
+The system shall allow users to register using email and password.
+
+The system shall allow users to login with valid credentials.
+
+The system shall display an error message for invalid login attempts.
+
+The system shall allow users to logout successfully.
+
+5.2 Product Search and Viewing
+
+The system shall allow users to search for products using keywords.
+
+The system shall display product details such as name, price, and description.
+
+The system shall allow users to view multiple products in a list format.
+
+5.3 Cart Management
+
+The system shall allow users to add products to the cart.
+
+The system shall allow users to remove products from the cart.
+
+The system shall display the total price of items in the cart.
+
+5.4 Order Placement
+
+The system shall allow users to place an order from the cart.
+
+The system shall confirm the order after successful placement.
+
+The system shall display an order success message.
+
+6. Non-Functional Requirements
+
+The system shall respond to user actions within acceptable time limits.
+
+The system shall be accessible through a web browser.
+
+The system shall ensure data security during login and checkout.
+
+The system shall handle multiple users simultaneously.
+
+7. Assumptions
+
+Users have an active internet connection.
+
+Test environment is stable and accessible.
+
+Sample test data is available for login and products.
+
+8. Constraints
+
+The system will be tested only on web browsers.
+
+Payment processing will be simulated for testing purposes.
+
+9. Acceptance Criteria
+
+All functional requirements must be testable.
+
+Login, search, cart, and order flows must work without errors.
+
+Proper error messages must be displayed for invalid actions.
